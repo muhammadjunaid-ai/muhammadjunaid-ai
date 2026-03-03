@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi 👋 I'm Muhammad Junaid
 
-<!--
-**muhammadjunaid-ai/muhammadjunaid-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Artificial Intelligence Graduate  
+💻 Python Developer  
+🤖 Machine Learning Enthusiast  
+📍 Pakistan  
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Pandas, NumPy
+- Scikit-learn
+- HTML, CSS, JavaScript
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- 🏠 House Price Prediction (Machine Learning)
+- 📊 Data Analysis Projects
+- 🌐 Web Development Projects
+
+## Contact Me
+📧 rjunaid7814@gmail.com 
+🔗 LinkedIn:https://www.linkedin.com/in/muhammad-junaid-ai-bbba47359⁠
